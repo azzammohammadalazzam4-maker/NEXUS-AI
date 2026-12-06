@@ -23,3 +23,14 @@ build/
 target/
 .DS_Store
 Thumbs.db
+
+# ========================================
+# BYOK Security Rules (NEXUS AI)
+# ========================================
+# The following must NEVER be committed:
+# - Real API keys (OpenAI, Anthropic, Google, etc.)
+# - Personal access tokens
+# - Passwords or authentication secrets
+# - NEXUS_SECRET_KEY value (use env var instead)
+# - secret.key file (auto-generated encryption key)
+# - Any file in .env* family (except .env.example)
